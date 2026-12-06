@@ -1,0 +1,6 @@
+streamlit[pdf]>=1.50,<2.0
+google-genai>=1.30,<2.0
+pydantic>=2.7,<3.0
+python-dotenv>=1.0,<2.0
+Pillow>=10,<13
+PyMuPDF>=1.24,<2.0
