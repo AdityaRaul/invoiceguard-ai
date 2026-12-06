@@ -1,0 +1,1 @@
+"""Validated invoice data models."""
